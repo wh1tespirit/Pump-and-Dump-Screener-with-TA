@@ -154,4 +154,17 @@ Pump-and-Dump-with-TA/
 
 ---
 
+## 👨‍💻 Автор
+
+Разработано для демонстрации навыков разработки Telegram-ботов и работы с внешним API.
+
+---
+<div align="center">
+
+**⭐ Если проект был полезен, поставьте звезду! ⭐**
+
+Made with ❤️ using Python and aiogram
+
+</div>
+
 
